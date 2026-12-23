@@ -1,0 +1,102 @@
+{
+ "author": "Rostyslav Shcherbyna",
+ "orcid": "0009-0000-3773-5789",
+ "updated": "2026-12-23",
+ "hub": "https://neozork.github.io/publications.html",
+ "preprints": [
+  {
+   "key": "measure-first",
+   "zenodo": "25560500",
+   "ssrn": null,
+   "date": "2026-12-23",
+   "project": "QWC",
+   "repo": "https://github.com/Protocolith/qwc-open-research",
+   "title": "Measure First, Claim Second: A Distribution-Based Instrument for Time Series and Its Limits",
+   "note": "The Quantum Wave Core method and the limits its own tests put on it."
+  },
+  {
+   "key": "one-alarm-threshold",
+   "zenodo": "25560516",
+   "ssrn": null,
+   "date": "2026-12-23",
+   "project": "QWC",
+   "repo": "https://github.com/Protocolith/qwc-open-research",
+   "title": "One Alarm Threshold, Many Sensors: Scale-Free Shape Comparison with Label-Free Abstention",
+   "note": "An unmodified threshold stayed usable on 34.2% of 237 pairs, against 19.8% for a range check; the preregistered superiority criterion was not met."
+  },
+  {
+   "key": "what-did-not-survive",
+   "zenodo": "25560523",
+   "ssrn": null,
+   "date": "2026-12-23",
+   "project": "QWC",
+   "repo": "https://github.com/Protocolith/qwc-open-research",
+   "title": "What Did Not Survive: Failed Tests, Corrections and Lost Data in a One-Person Research Project on Time Series",
+   "note": "The negative results of the QWC programme, reported in full."
+  },
+  {
+   "key": "protocolith-ledger",
+   "zenodo": "25124703",
+   "ssrn": "7816383",
+   "date": "2026-12-12",
+   "project": "Protocolith",
+   "repo": "https://github.com/Protocolith/protocolith",
+   "title": "Protocolith: Design and Tampering Evaluation of a Hash-Chained Ledger for Trial Records",
+   "note": "A threat model and a tampering evaluation of release 0.7.0."
+  },
+  {
+   "key": "alpha-readiness-level",
+   "zenodo": "24630078",
+   "ssrn": "7764318",
+   "date": "2026-11-28",
+   "project": "Monte-Neo",
+   "repo": "https://github.com/NeoZorK/Monte-Neo/tree/main/paper/arl-standard",
+   "title": "The Alpha Readiness Level: A Calibrated Evidence Scale for Trading-Strategy Backtests",
+   "note": "An open scale for the evidence behind a backtest, calibrated on cases with known truth."
+  },
+  {
+   "key": "phantom-mean-reversion",
+   "zenodo": "24561375",
+   "ssrn": "7757379",
+   "date": "2026-11-26",
+   "project": "Monte-Neo",
+   "repo": "https://github.com/NeoZorK/Monte-Neo",
+   "title": "Phantom Mean Reversion: How Rolling Hedge Ratios Manufacture Profits in Pairs-Trading Backtests",
+   "note": "How a rolling hedge ratio books profit on pure random walks, and two checks that detect it."
+  }
+ ],
+ "archives": [
+  {
+   "name": "Quantum Wave Core",
+   "zenodo": "25560531",
+   "concept": "25560530",
+   "version": "0.1.0",
+   "repo": "https://github.com/Protocolith/qwc-open-research",
+   "kind": "software"
+  },
+  {
+   "name": "Protocolith",
+   "zenodo": "24349997",
+   "concept": "24021995",
+   "version": "0.7.0",
+   "repo": "https://github.com/Protocolith/protocolith",
+   "kind": "software"
+  },
+  {
+   "name": "Monte-Neo",
+   "zenodo": "23496149",
+   "concept": "23479894",
+   "version": "0.54.0",
+   "repo": "https://github.com/NeoZorK/Monte-Neo",
+   "kind": "software"
+  },
+  {
+   "name": "Calibration of the Alpha Readiness Level: pre-registration, code and per-case results",
+   "zenodo": "24629858",
+   "concept": "24603670",
+   "version": "2.0",
+   "repo": "https://github.com/NeoZorK/Monte-Neo/tree/main/paper/arl-standard",
+   "kind": "dataset"
+  }
+ ]
+}
