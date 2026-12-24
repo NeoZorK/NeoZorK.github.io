@@ -1,7 +1,7 @@
 {
  "author": "Rostyslav Shcherbyna",
  "orcid": "0009-0000-3773-5789",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "hub": "https://neozork.github.io/publications.html",
  "preprints": [
   {
@@ -84,9 +84,9 @@
   },
   {
    "name": "Monte-Neo",
-   "zenodo": "23496149",
+   "zenodo": "25580453",
    "concept": "23479894",
-   "version": "0.54.0",
+   "version": "0.60.1",
    "repo": "https://github.com/NeoZorK/Monte-Neo",
    "kind": "software"
   },
